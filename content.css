@@ -1,0 +1,56 @@
+/* 页面内提示条样式 */
+#__translator_toast__ {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 2147483647;
+  max-width: min(440px, 80vw);
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: rgba(32, 34, 40, 0.94);
+  color: #fff;
+  font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  white-space: pre-line;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+#__translator_toast__.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#__translator_toast__.is-error {
+  background: rgba(178, 46, 46, 0.95);
+}
+
+/* ===== 双语对照显示 ===== */
+
+.bt-wrapper {
+  display: inline;
+}
+
+.bt-translation {
+  display: inline;
+}
+
+/* 原文：灰色小字，行内紧跟译文 */
+.bt-original {
+  display: inline;
+  margin-left: 6px;
+  font-size: 0.85em;
+  font-weight: 400;
+  color: #8a8f99;
+}
+
+/* 换行模式：原文显示在译文下方 */
+.bt-bilingual-block .bt-original {
+  display: block;
+  margin-left: 0;
+  margin-top: 2px;
+  font-size: 0.82em;
+  opacity: 0.9;
+}
